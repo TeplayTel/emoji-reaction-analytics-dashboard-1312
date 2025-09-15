@@ -1,1 +1,3 @@
-# emoji-reaction-analytics-dashboard-1312
+# Project Repository
+
+This is the initial README file for the project.
